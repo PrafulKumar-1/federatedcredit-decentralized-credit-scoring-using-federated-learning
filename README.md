@@ -1,0 +1,1 @@
+# FederatedCredit: Decentralized Credit Scoring using Federated Learning
